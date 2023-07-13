@@ -1,5 +1,14 @@
 Database schema 
 
+# Install the NuGet package provider if not already installed
+if (-not (Get-PackageProvider -Name NuGet -ErrorAction SilentlyContinue)) {
+    Install-PackageProvider -Name NuGet -Force
+}
+
+# Install the HtmlAgilityPack package
+Install-Package -Name HtmlAgilityPack -ProviderName NuGet -Force
+
+
 Exception calling "LoadFrom" with "1" argument(s): "Could not load file or assembly '
 file:///C:\test\ReadHTMLAndUpdateDB-main\ReadHTMLAndUpdateDB-main\HtmlAgilityPack.dll
 ' or one of its dependencies. Operation is not supported. (Exception from HRESULT: 
