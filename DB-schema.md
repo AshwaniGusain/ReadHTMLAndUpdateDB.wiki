@@ -1,6 +1,12 @@
 Database schema 
 
-
+Exception calling "LoadFrom" with "1" argument(s): "Could not load file or assembly '
+file:///C:\test\ReadHTMLAndUpdateDB-main\ReadHTMLAndUpdateDB-main\HtmlAgilityPack.dll
+' or one of its dependencies. Operation is not supported. (Exception from HRESULT: 
+0x80131515)"
+At C:\test\ReadHTMLAndUpdateDB-main\ReadHTMLAndUpdateDB-main\FinalHTMLTODB.ps1:3 
+char:1
++ [System.Reflection.Assembly]::LoadFrom("C:\test\ReadHTMLAndUpdateDB-m ..
 `create database Sectioninformation_db
 
 USE Sectioninformation_db
