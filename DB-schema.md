@@ -1,4 +1,6 @@
 
+
+https://caiomsouza.medium.com/fix-for-powershell-script-not-digitally-signed-69f0ed518715
 https://nuget.info/packages/HtmlAgilityPack/1.11.48
 Database schema 
 
