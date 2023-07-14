@@ -1,3 +1,5 @@
+
+https://nuget.info/packages/HtmlAgilityPack/1.11.48
 Database schema 
 
 # Install the NuGet package provider if not already installed
